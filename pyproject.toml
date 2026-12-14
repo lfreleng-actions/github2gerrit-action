@@ -137,7 +137,7 @@ target-version = "py311"
 [tool.ruff.lint]
 # Keep default rules strict; allow incremental adoption via ignores if needed.
 select = [
-  "E", "F", "I", "UP", "ASYNC", "S", "B", "A",
+  "E", "W", "F", "I", "UP", "ASYNC", "S", "B", "A",
   "C4", "DTZ", "EXE", "G", "PIE", "PLE", "PLW",
   "RUF", "SIM", "T20", "TID", "TRY"
 ]
